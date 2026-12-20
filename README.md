@@ -1,6 +1,6 @@
 # newsdigest
 
-[![CI](https://github.com/sharatchandrasai999-sketch/newsdigest/actions/workflows/ci.yml/badge.svg)](https://github.com/sharatchandrasai999-sketch/newsdigest/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![License](https://img.shields.io/github/license/sharatchandrasai999-sketch/newsdigest)
+[![CI](https://github.com/sharatchandrasai999-sketch/newsdigest/actions/workflows/ci.yml/badge.svg)](https://github.com/sharatchandrasai999-sketch/newsdigest/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License](https://img.shields.io/github/license/sharatchandrasai999-sketch/newsdigest)
 
 A daily news digest from RSS feeds. Fetches one or more feeds, drops
 near-duplicate stories, writes a short extractive summary for each item,
